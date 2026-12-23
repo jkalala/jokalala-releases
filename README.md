@@ -38,6 +38,12 @@ SmartScreen may prompt on first run.
 
 `jkalala` is the project's GitHub namespace.
 
+## After installation
+
+Record the CLI version alongside your scan results. Check the [CLI reference](https://www.jokalala.com/docs/sast/cli) for the options supported by the current build. The [CI integration guides](https://www.jokalala.com/guides) cover checkout history, failure thresholds and retaining SARIF when a job fails.
+
+For a research rerun, use the binary and inputs specified by the [versioned study](https://www.jokalala.com/research). Installing the newest release can change which files and rules are evaluated.
+
 ## Support
 
 support@jokalala.com · https://jokalala.com
